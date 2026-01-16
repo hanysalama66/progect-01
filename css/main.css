@@ -1,0 +1,93 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Lato", sans-serif;
+  overflow-x: hidden;
+}
+/* HERO SECTION */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100vh;
+  width: 100%;
+  background: url(../Pictures/unsplash_dcPThE8G59E.png) no-repeat center
+    center/cover;
+  color: #fff;
+  padding: 0 20px;
+}
+.hero .content {
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+.hero h1 {
+  font-size: clamp(40px, 8vw, 96px);
+  font-weight: 700;
+  line-height: 1.1;
+}
+.hero p {
+  font-size: clamp(16px, 2vw, 26px);
+  font-weight: 400;
+  line-height: 1.5;
+}
+.hero .btn {
+  background: #fff;
+  color: #000;
+  padding: 18px 40px;
+  border-radius: 36px;
+  font-size: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.hero .btn:hover {
+  background: #0088cc;
+  color: #fff;
+}
+/* IMAGE CARDS */
+.image-card-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; /* ← يخليها تنزل تحت بعض لو الشاشة صغيرة */
+  /* gap: 30px; */
+  /* padding: 60px 20px; */
+  background: #fff;
+}
+.image-card-bottom .frame {
+  width: min(100%, 480px); /* ← أقصى عرض 480px */
+  height: 524px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+.image-card-bottom img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+/* RESPONSIVE FIXES */
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    padding: 100px 20px;
+  }
+  .hero h1 {
+    font-size: 48px;
+  }
+  .hero p {
+    font-size: 18px;
+  }
+  .image-card-bottom .frame {
+    height: 350px;
+  }
+}
